@@ -1,0 +1,6 @@
+body { font-family: Arial, sans-serif; }
+#calendar { display: grid; grid-template-columns: repeat(6, 1fr); gap: 10px; }
+.day { padding: 20px; background: #eee; text-align: center; cursor: pointer; }
+#modal.hidden { display: none; }
+#modal { position: fixed; top: 0; left: 0; right: 0; bottom: 0; background: rgba(0,0,0,0.6); display: flex; justify-content: center; align-items: center; }
+#modal-content { background: #fff; padding: 20px; border-radius: 10px; }
